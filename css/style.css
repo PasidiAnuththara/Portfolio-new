@@ -25,10 +25,22 @@ body {
     background-color: rgb(45, 73, 102);
 }
 
+.card-title{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    color: rgb(0, 209, 118);
+}
+
+.card-subtitle{
+    color: rgb(4, 31, 32);
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+
 .text {
     color: rgb(223, 106, 244);
     text-shadow: #0d1425;
 }
+
+
 
 
 
