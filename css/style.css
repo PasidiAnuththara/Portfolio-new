@@ -41,9 +41,10 @@ h1, .h1 {
 }
 }
 
-.card-subtitle{
-    color: rgb(4, 31, 32);
-    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+.card-subtitle {
+    color: #f8fafc;
+    font-weight: 600;
+    margin-bottom: 0.75rem;
 }
 
 .text {
