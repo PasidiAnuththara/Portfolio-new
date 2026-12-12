@@ -70,6 +70,11 @@ h1, .h1 {
     border-color: #0369a1;
 }
 
+.badge-blue {
+    background: rgba(56, 189, 248, 0.15);
+    color: #38bdf8;
+}
+
 
 
 
